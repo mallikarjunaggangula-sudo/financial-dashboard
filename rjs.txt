@@ -1,0 +1,281 @@
+REACT.JS:
+---------
+
+21-1-26:
+========
+->Introduction: 
+ --------------
+
+ ->REACT.JS is "Javascript Library".
+ ->REACT.JS used to develop "Webapplications".
+ ->REACT.JS released by "Facebook".
+ ->REACT.JS current version is 19.x.
+ ->REACT.JS also used to develop reusable "user interfaces".
+
+
+Features REACT.JS:
+=================
+  1)Components.
+   ->Partition of webpage called as Component.
+   ->As a react developer we are able to create morethan one component.
+   ->Components are reusable.
+   ->REACT application's are components based.
+   ->We can provide interaction between components.  
+   ->We have two types of components.
+    a)functional components.
+    b)class components.
+
+
+    27-1-26:
+    ========
+
+    STATE:
+
+     ->when ever state changes component automatically "re-render".
+     ->state updates are asynchronus operations.
+     ->state also called as predefined object.
+
+
+  State in functional components:
+  ==============================
+  ->useState() is the predefined hook, used to define state in functional component.
+
+   Ex:
+     const [str,setStr] = useState ("React");
+     <p>{str}</p>  //React
+     setStr{"ReactJS} ;
+     <p>{str}</p>  //ReactJS
+
+
+
+     const [num1,setNum1] = useState(200);
+     const [num2,setNum2] = useState(100);
+
+     <p>{num1}</p>  //200
+     <p>{num2}</p>  //100
+     <p>Addition. {num1+num2}</p>  //300
+     <p>subtraction. {num1+num2}</p>  //100
+     <p>multioplication. {num1*num2}</p>  //20,000
+     <p>division. {num1/num2}</p>  //2
+     
+
+
+     3)boolean:
+     =======
+     const [falg,setFlag] = useState(true);
+     const [flag1,setFlag1] = useState (false);
+
+     {
+      flag ? <p>{num1}</p> : <p>{num2}</p>
+     }
+     {
+      !flag ? <p>{num1}</p> : <p>{num2}</p>
+     }
+
+     {
+      flag1 ? <p>{num1}</p> : <p>{num2}</p>
+     }
+
+     {
+      !flag1 ? <p>{num1}</p> : <p>{num2}</p>
+     }
+
+
+
+     {
+      flag ?  <Dashbord></Dashbord>: <Login></Login>
+     }
+
+
+     {
+      !flag ?  <Dashbord></Dashbord>: <Login></Login>
+     }
+
+
+4)list:
+====
+
+->we will ewpresent list with the help of "[]".
+->we will iterate with the help of "map".
+
+1)const [list1,setList] = useState ([1,2,3,4,5]);
+{
+  liest.map((x,y)=>{
+    reutrn (<p key={index}>{x}</p> )
+  })
+}
+
+Note:  "key" used to track the list elements
+
+2)const [list2,setList2] = useState ([`HTML`,`CSS`,`JAVASCRIPT`,`REACTJS`,`NODEJS`]);
+
+{
+  list2.map((x,y)=>{
+    return(<p key={index}>{x}</p>)
+  })
+}
+
+3) const [list3,setList3] = useState ([`Hello`,100,true,undefined,null]);
+  
+   {
+    list3.map((x,y)=>{
+      return(<p key={x}</p>)
+    })
+   }
+
+
+
+
+ 5) object:
+  ======
+
+   -> const [obj1,setObj1] = useState({key1:`Frontend`,key2:`Backend`,key3:`Database`});
+
+   sol1: (.dot operator)            
+
+    <p>{obj1.key1}</p>  
+    <p>{obj1.key2}</p> 
+     <p>{obj1.key3}</p> 
+
+
+
+    sol2:(destructuring):
+
+    const {key1,key2,key3} = obj1;
+    <p>{key1}</p>
+    <p>{key2}</p>
+    <p>{key3}</p>
+
+    const [obj2,setObj2] = useState ({num1:300,num2:200,num3:100});
+
+    sol1 : 
+
+    <p>{obj2.num1}</p>  
+    <p>{obj2.num2}</p> 
+    <p>{obj2.num3}</p> 
+
+
+    sol2:
+    const {num1,num2,num3} = obj2;
+    <p>{num1}</p> 
+    <p>{num2}</p> 
+    <p>{num3}</p>  
+
+
+
+
+    6)list of objects:
+    ================
+ Ex1:
+ ---
+    const [emps,setEmps] = useState ([{eno:111,ename:"Emp1",esal:1},
+                                      {eno:222,ename:"Emp2",esal:2},
+                                      {eno:333,ename:"Emp3",esal:3},
+                                      {eno:444,ename:"Emp4",esal:4},
+                                      {eno:555,ename:"Emp5",esal:5}]);
+
+
+ <table>
+ ------
+ -----
+ ----
+  {emps.map((x,y)=>{
+    return(tr key={index}>{
+      <td>{x.eno}</td>
+      <td>{x.ename}</td>
+      <td><i className="fa fa-inr"></i>{x.esal}</td>
+
+    </tr>
+    })
+  })}
+  </table>
+
+
+
+
+
+
+  Ex2:
+  ---
+  const [product,setProducts] = useState([{pid:111,pname:`Lenovo`,pcost:100,pdisc:10%},
+                                          {pid:222,pname:`Acer`,pcost:200,pdisc:6%},
+                                          {pid:333,pname:`HP`,pcost:300,pdisc:11%},
+                                          {pid:444,pname:`Dell`,pcost:400,pdisc:18%},
+                                          {pid:555,pname:`Mac`,pcost:500,pdisc:14%}]);
+
+ 
+ <table>
+  ---
+  ---
+  --
+
+  {
+    products.map((x,y)=>{
+       return(<tr key={index}>
+       <td>{x.pname}</td>
+       <td>{x.pname}</td>
+       <td>{x.pcost}</td>
+       <td>{x.pdisc}</td>
+       </tr>
+
+      )
+    })
+  }
+
+</table>
+
+
+
+state in class component:
+========================
+ this.state = {
+  str : `ReactJS`,
+  num : 100,
+  flag : true,
+  list : [1,2,3,4],
+  obj : {key1:`Hello`},
+  watches : [{name:`Times`,pcost:2000},
+             {name`Firebolt`,pcost:1400}]
+ };
+
+ <p>{this.state.str}</p>  //ReactJS
+  this.setstate({
+    str : `React 19.x`
+  })  ;
+
+  <p>{this.state.str}</p>  //RecatJS 19.x
+
+  <p>{this.state.num} </p>  //100
+
+  this.setstate({
+    num :1000
+  });
+  <p>{this.state.num}</p>  //1000
+
+  {
+    this.state.flag ? {this.state.str} : {this.state.num}
+  }
+                                                     //ReactJS 19.x
+  {
+    !this.state.flag ? {this.state.str} : {this.state.num}
+  } 
+                                                           //1000
+  {
+    this.state.list.map((x,y)=>{
+      return(<p key={index}>{x}</p>
+      )
+    })
+  }
+
+
+  {
+    this.state.obj.key1
+  }
+
+
+
+16-2-26:
+=======
+contextAPI
+
+
