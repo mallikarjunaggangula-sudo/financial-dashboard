@@ -2,7 +2,7 @@
 const Comp5 = ()=>{
   return(
     <>
-    <h1>Comp5!!!</h1>
+    <h1>Welcome to Comp5...!</h1>
     </>
   )
 }

@@ -2,9 +2,8 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
-import Comp1 from './components/Comp1.jsx'
-import Comp4 from './components/Comp4.jsx'
-import Comp7 from './components/Comp7.jsx'
+
+
 import Inline from './components/Inline.jsx'
 import State from './components/State.jsx'
 import Parent1 from './components/Parent1.jsx'
@@ -26,6 +25,11 @@ import DeleteEx from './components/DeleteEx.jsx'
 import Events from './components/Events.jsx'
 import Master from './components/Master.jsx'
 import Test1 from './components/Test1.jsx'
+import Child5 from './components/Child5.jsx'
+import Comp5 from './components/Comp5.jsx'
+import Comp7 from './components/Comp7.jsx'
+import Comp1 from './components/Comp1.jsx'
+import Comp4 from './components/Comp4.jsx'
 createRoot(document.getElementById('root')).render(
-  <Test1 />,
+  <Comp4 />,
 )

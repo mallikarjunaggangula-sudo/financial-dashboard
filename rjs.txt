@@ -9,7 +9,7 @@ REACT.JS:
  ->REACT.JS is "Javascript Library".
  ->REACT.JS used to develop "Webapplications".
  ->REACT.JS released by "Facebook".
- ->REACT.JS current version is 19.x.
+ ->REACT.JS current version is "19.x".
  ->REACT.JS also used to develop reusable "user interfaces".
 
 
@@ -30,10 +30,12 @@ Features REACT.JS:
     ========
 
     STATE:
-
+    ******
+     ->State manage the component's data.
      ->when ever state changes component automatically "re-render".
      ->state updates are asynchronus operations.
-     ->state also called as predefined object.
+     ->state also called as "predefined object".
+     ->State is a mutable.
 
 
   State in functional components:
@@ -93,10 +95,10 @@ Features REACT.JS:
 
 
 4)list:
-====
+  *****
 
-->we will ewpresent list with the help of "[]".
-->we will iterate with the help of "map".
+->we will represent list with the help of "[]".
+->we will iterate thee list  with the help of "map" function.
 
 1)const [list1,setList] = useState ([1,2,3,4,5]);
 {
@@ -126,10 +128,10 @@ Note:  "key" used to track the list elements
 
 
 
- 5) object:
-  ======
+ 5)object:
+   *******
 
-   -> const [obj1,setObj1] = useState({key1:`Frontend`,key2:`Backend`,key3:`Database`});
+  -> const [obj1,setObj1] = useState({key1:`Frontend`,key2:`Backend`,key3:`Database`});
 
    sol1: (.dot operator)            
 
@@ -165,7 +167,7 @@ Note:  "key" used to track the list elements
 
 
     6)list of objects:
-    ================
+    ******************
  Ex1:
  ---
     const [emps,setEmps] = useState ([{eno:111,ename:"Emp1",esal:1},
@@ -227,7 +229,7 @@ Note:  "key" used to track the list elements
 
 
 state in class component:
-========================
+*************************
  this.state = {
   str : `ReactJS`,
   num : 100,
@@ -271,11 +273,4 @@ state in class component:
   {
     this.state.obj.key1
   }
-
-
-
-16-2-26:
-=======
-contextAPI
-
 

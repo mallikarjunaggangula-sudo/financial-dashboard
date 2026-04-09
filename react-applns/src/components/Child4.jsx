@@ -1,5 +1,5 @@
 
-const Child4 = ({list})=>{
+const Child4 = ({})=>{
 return(
     <>
     {list.map((element,index)=>{
